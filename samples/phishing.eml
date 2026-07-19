@@ -1,0 +1,17 @@
+From: PayPal Security <service@paypa1-secure.xyz>
+Reply-To: recover@mail-verify.top
+To: victim@example.com
+Subject: Urgent: Your account has been suspended - verify within 24 hours
+Content-Type: text/html
+
+<html>
+<body>
+<p>Dear Customer,</p>
+<p>We detected unusual activity. Your account has been <b>suspended</b>.
+You must <b>verify your account</b> immediately or it will expire within 24 hours.</p>
+<p>Please <a href="http://185.220.101.45/paypal/login">https://www.paypal.com/login</a>
+to confirm your identity and update your billing information.</p>
+<p>Act now to avoid permanent closure.</p>
+<p>PayPal Security Team</p>
+</body>
+</html>

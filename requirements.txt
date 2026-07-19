@@ -1,0 +1,5 @@
+# Runtime
+anthropic>=0.40
+
+# Development / testing
+pytest>=7.0
