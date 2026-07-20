@@ -1,6 +1,6 @@
 # 🎣 phish-analyzer
 
-![Python](https://img.shields.io/badge/Python-3776AB-?style=flat&logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-12%20passing-brightgreen?style=flat) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Claude](https://img.shields.io/badge/AI-Claude%20API-8A2BE2?style=flat)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-12%20passing-brightgreen?style=flat) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Claude](https://img.shields.io/badge/AI-Claude%20API-8A2BE2?style=flat)
 
 An **AI-assisted phishing email analyzer**. It extracts red-flag indicators from
 an email with fast local heuristics, then uses **Claude** to deliver a verdict —
